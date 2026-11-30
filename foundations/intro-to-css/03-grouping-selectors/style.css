@@ -1,1 +1,16 @@
 /* Add CSS Styling */
+
+.plain,
+.nice {
+    font-size: 28px;
+    font-family: Helvetica, "Times New Roman", sans-serif;
+}
+
+.plain {
+    color: white;
+    background-color: black;
+}
+
+.nice {
+    background-color: yellow;
+}
